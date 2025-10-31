@@ -19,7 +19,7 @@ cryo_cli = { version = "0.3.2", path = "./crates/cli" }
 cryo_freeze = { version = "0.3.2", path = "./crates/freeze" }
 cryo_to_df = { version = "0.3.2", path = "./crates/to_df" }
 
-alloy = { version = "0.6.4", features = [
+alloy = { git = "https://github.com/talentprotocol/alloy.git", branch = "ignore-transactions-0x7e-from-v0.8.3", features = [
     "full",
     "rpc-types-trace",
     "provider-ws",
@@ -28,6 +28,7 @@ alloy = { version = "0.6.4", features = [
     "provider-trace-api",
     "transport-ipc-mock",
 ] }
+
 anstyle = "1.0.4"
 async-trait = "0.1.74"
 chrono = { version = "0.4.31", features = ["serde"] }
